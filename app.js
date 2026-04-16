@@ -48,7 +48,7 @@ function renderGrid(products) {
       <p class="product-desc">${p.description}</p>
       <div class="product-price">$ ${p.price} <span>/ ${p.unit}</span></div>
       <div class="product-actions">
-        <a href="https://wa.me/34600000000?text=${encodeURIComponent(p.whatsappMessage)}" 
+        <a href="https://wa.me/573177437383?text=${encodeURIComponent(p.whatsappMessage)}" 
            class="btn btn--small btn--whatsapp" target="_blank" rel="noopener noreferrer"
            aria-label="Consultar ${p.name} por WhatsApp">
           <i class="bi bi-whatsapp" aria-hidden="true"></i> <!--Consultar-->
