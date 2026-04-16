@@ -1,0 +1,362 @@
+[
+  {
+    "id": "khamrah-qahwa",
+    "name": "Khamrah Qahwa",
+    "price": "172.000",
+    "unit": "100ml",
+    "description": "Khamrah Qahwa de Lattafa Perfumes es una fragancia para hombres y mujeres. Se trata de una fragancia nueva, lanzada en 2023. Sus notas de salida son canela, cardamomo y jengibre; las notas de corazón son praliné, frutas confitadas y flores blancas; y las notas de fondo son café, vainilla, haba tonka, benjuí y almizcle.",
+    "badge": "Agotado",
+    "image": "images/oud-noir.webp",
+    "imageAlt": "Botella Oud Noir con cristal tallado y líquido dorado ámbar",
+    "whatsappMessage": "Hola, me interesa Khamrah Qahwa",
+    "pyramid": {
+      "head": ["Jengibre", "Canela", "Cardamomo"],
+      "heart": ["Praliné", "frutas confitadas", "flores blancas"],
+      "base": ["Café arábica", "habas tonka", "almizcle", "benjuí", "vainilla"]
+    },
+    "maceration": "6 meses",
+    "units": 50
+  },
+  {
+    "id": "odyssey-mandarin-sky-elixir",
+    "name": "Odyssey Mandarin Sky Elixir",
+    "price": "229.000",
+    "unit": "100ml",
+    "description": "Odyssey Mandarin Sky Elixir es una fragancia impactante y contemporánea que combina a la perfección la vibrante frescura cítrica con una calidez rica y sensual. Creada para quienes destacan por naturaleza, este aroma seductor transforma cada momento en una expresión de confianza y elegancia refinada.",
+    "badge": null,
+    "image": "images/Untitleddesign_74.webp",
+    "imageAlt": "Botella Rose Éternelle con cristal pulido y tonos rosados",
+    "whatsappMessage": "Hola, me interesa Odyssey Mandarin Sky Elixir",
+    "pyramid": {
+      "head": ["mandarina", "naranja", "lavanda", "cardamomo", "pimienta negra"],
+      "heart": ["caramelo", "haba tonka", "pachulí", "incienso"],
+      "base": ["vainilla", "vetiver"]
+    },
+    "maceration": "8 meses",
+    "units": 35
+  },
+  {
+    "id": "odyssey-bahamas",
+    "name": "ODYSSEY BA HA MAS",
+    "price": "187.000",
+    "unit": "100ml",
+    "description": "Odyssey BA HA MAS de ARMAF llega como una escapada de carnaval: vibrante, fresca y liberadora sin esfuerzo. Se abre con una explosión brillante de frutas tropicales, que resplandecen como la luz del sol bailando sobre aguas turquesas. BA HA MAS no necesita anunciarse; simplemente te transporta.",
+    "badge": "Limitado",
+    "image": "images/GS-OdysseyLimoni_PhotoGrid.pngDisplayingGS-OdysseyLimoni_PhotoGrid.png._10.webp",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa ODYSSEY BA HA MAS",
+    "pyramid": {
+      "head": ["Melón cantalupo", "melón", "Algas", "sal", "manzana Granny Smith", "pera", "ciruela"],
+      "heart": ["Notas acuáticas", "nenúfar (lirio de agua)", "musgo de roble", "Incienso"],
+      "base": ["almizcle", "ámbar", "azúcar", "cedro"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "al-qiam-gold",
+    "name": "Al Qiam Gold",
+    "price": "153.000",
+    "unit": "100ml",
+    "description": "Al Qiam Gold de Lattafa Perfumes es una fragancia de la familia olfativa para Hombres. Esta fragrancia es nueva. Al Qiam Gold se lanzó en 2022. Las Notas de Salida son azafrán y frambuesa; las Notas de Corazón son cuero y pachulí; las Notas de Fondo son madera de oud, madera de gaiac, ámbar, benjuí y vetiver.",
+    "badge": null,
+    "image": "images/w=1200,h=1200,fit=pad.webp",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa Al Qiam Gold",
+    "pyramid": {
+      "head": ["azafrán", "frambuesa"],
+      "heart": ["cuero", "pachulí"],
+      "base": ["madera de oud", "benjuí", "ámbar", "madera de gaiac", "vetiver"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "rome-extradose-pour-homme",
+    "name": "Rome Extradose Pour Homme",
+    "price": "196.000",
+    "unit": "100ml",
+    "description": "Rome Extradose Pour Homme, composición audaz y refinada, expresa masculinidad moderna con frescura vibrante y una profundidad sutil. Los cítricos brillantes abren la fragancia antes de desplegarse en frutas verdes frescas y delicadas notas florales, asentándose en una base cálida y texturizada de maderas y ámbar gris.",
+    "badge": "Agotado",
+    "image": "images/1_b6238157-6dc1-4938-92a6-c75b45481a7d_1800x1800.webp",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa Rome Extradose Pour Homme",
+    "pyramid": {
+      "head": ["Bergamota", "limón"],
+      "heart": ["Hoja de higuera", "musgo blanco", "jazmín", "manzana verde"],
+      "base": ["Capriloilo", "madera de guayaco", "sándalo", "ámbar gris"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "odyssey-spectra",
+    "name": "Odyssey Spectra",
+    "price": "160.000",
+    "unit": "100ml",
+    "description": "ARMAF Odyssey Spectra, fragancia creada para personas audaces y seguras. Este cautivador Eau de Parfum abre con explosión de notas cítricas y especiadas frescas, despiertan los sentidos al instante. Al asentarse, cálidos matices amaderados se funden con ámbar y almizcle, creando una fragancia misteriosa y magnética.",
+    "badge": null,
+    "image": "images/w=1200,h=1200,fit=pad (1).webp",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa Odyssey Spectra",
+    "pyramid": {
+      "head": ["canela", "manzana", "bergamota"],
+      "heart": ["canela", "lavanda", "flor de azahar del naranjo", "lirio de los valles (muguete)"],
+      "base": ["vainilla", "tabaco", "haba tonka", "ámbar", "pachulí"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "odyssey-toffee-coffee",
+    "name": "Odyssey TOFFEE COFFEE",
+    "price": "196.000",
+    "unit": "100ml",
+    "description": "ARMAF Odyssey TOFFEE COFFEE es ese primer sorbo de algo rico, cálido y un poco adictivo. Es como la hora dorada en tu cafetería favorita: intenso, cremoso y con un toque sofisticado. Imagina un dulce caramelo que se funde con el sabor tostado, con la personalidad justa para que resulte interesante.",
+    "badge": "Limitado",
+    "image": "images/image-2025-09-17T101436.297_900x_e81ecbd2-c355-4e04-8ea5-102a8f264326.webp",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa Odyssey TOFFEE COFFEE",
+    "pyramid": {
+      "head": ["café", "dulce de leche", "miel", "azafrán", "bergamota"],
+      "heart": ["tófe", "Lactonas", "musgo de roble", "flores blancas", "rosa de Bulgaria (rosa Damascena de Bulgaria)"],
+      "base": ["vainilla", "caña de azúcar", "ámbar", "notas amaderadas", "almizcle blanco"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "odyssey-revolution-ultra-edition",
+    "name": "Odyssey Revolution Ultra Edition",
+    "price": "187.000",
+    "unit": "100ml",
+    "description": "ARMAF Odyssey Revolution Ultra Edition, fragancia audaz y moderna; perfil fresco, especiado y amaderado para hombres. El corazón revela hojas de violeta aromáticas y acordes marinos; añaden una frescura marina que equilibra la explosión cítrica inicial. Adecuada para oficina y ocasiones elegantes e informales.",
+    "badge": null,
+    "image": "images/Untitled_design_-_2025-09-11T232349.092.webp",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa Odyssey Revolution Ultra Edition",
+    "pyramid": {
+      "head": ["piña", "grosellas negras", "naranja sanguina", "salvia"],
+      "heart": ["praliné", "vainilla", "ciruela", "cardamomo"],
+      "base": ["pachulí", "haba tonka"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "now-women-rave",
+    "name": "Now Women RAVE",
+    "price": "132.000",
+    "unit": "100ml",
+    "description": "Sumérgete en un mundo de encanto y feminidad con Rave Now Pink for Women de Lattafa, fragancia que celebra la dulzura, elegancia y espíritu libre de la mujer moderna. La primera pulverización, despliega una deliciosa sinfonía de frutas rojas jugosas y chispeantes; envuelven los sentidos con frescor vibrante y adictivo.",
+    "badge": null,
+    "image": "images/lattafa-rave-now-pink-perfume-mujer-web-768x768.webp",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa Now Women RAVE",
+    "pyramid": {
+      "head": ["Frutas rojas", "naranja"],
+      "heart": ["malvavisco (bombón)", "jazmín", "lirio de los valles (muguete)"],
+      "base": ["vainilla", "almizcle", "musgo"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "odyssey-artisto",
+    "name": "ODYSSEY ARTISTO",
+    "price": "216.000",
+    "unit": "100ml",
+    "description": "ODYSSEY ARTISTO es una fragancia magistralmente elaborada que celebra la individualidad, la elegancia y la audacia. Se abre con una vibrante explosión de cítricos y especias, evoluciona hacia un corazón de sofisticación floral y se asienta en una base cálida y sensual de maderas y ámbar.",
+    "badge": "Limitado",
+    "image": "images/ODYSSEYARTISTO2_f490a3fd-b87b-4f1d-9926-656cc50fb12e.webp",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa ODYSSEY ARTISTO",
+    "pyramid": {
+      "head": ["bergamota", "Notas de frutos secos", "salvia"],
+      "heart": ["coco", "frutas tropicales", "canela"],
+      "base": ["ámbar", "vainilla", "haba tonka"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "odyssey-limoni",
+    "name": "Odyssey Limoni",
+    "price": "175.000",
+    "unit": "100ml",
+    "description": "Armaf Odyssey Limoni, fragancia unisex que invita a vivir cada momento con autenticidad; joya olfativa de la familia Oriental Frutal, te cautivará con su exquisita combinación de cítricos y especias. Odyssey Limoni es más que un perfume, es una declaración de intenciones. Perfecta para cualquier ocasión.",
+    "badge": "Agotado",
+    "image": "images/w=1200,h=1200,fit=pad.jpg",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa Odyssey Limoni",
+    "pyramid": {
+      "head": ["limón (lima ácida)", "naranja dulce", "mandarina", "bergamota"],
+      "heart": ["flor de azahar del naranjo", "Notas marinas", "jengibre"],
+      "base": ["té", "almizcle", "ámbar"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "sceptre-malachite",
+    "name": "Sceptre Malachite",
+    "price": "170.000",
+    "unit": "100ml",
+    "description": "Con su composición única, MAISON ALHAMBRA SCEPTRE MALACHITE muestra la belleza de la malaquita, una piedra preciosa conocida por sus vibrantes tonos verdes, evocando una sensación de lujo y exclusividad. Abre con una explosión de cítricos frescos, y equilibra con la calidez de los acordes frutales y especiados.",
+    "badge": null,
+    "image": "images/w=1200,h=1200,fit=pad (3).webp",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa Sceptre Malachite",
+    "pyramid": {
+      "head": ["Mandarina verde", "bergamota", "grosellas negras"],
+      "heart": ["Notas aromáticas", "notas especiadas", "jazmín", "pimienta rosa", "lavanda"],
+      "base": ["ámbar", "almizcle", "notas amaderadas", "vetiver"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "odyssey-marshmallow",
+    "name": "ODYSSEY MARSHMALLOW",
+    "price": "210.000",
+    "unit": "100ml",
+    "description": "Odyssey MARSHMALLOW de ARMAF llega flotando como un sueño: suave, dulce y envuelto en puro confort. Se abre con un brillo delicado, ligero y etéreo como la risa en una tarde soleada. Debajo de todo hay una calidez reconfortante, como suéteres acogedores, notas escritas a mano y momentos que se sienten como en casa.",
+    "badge": null,
+    "image": "images/image_25_900x_2cb9bf8a-a238-4c48-bb1d-3dfe1f9ae017.webp",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa ODYSSEY MARSHMALLOW",
+    "pyramid": {
+      "head": ["Pomelo Rosa", "Jengibre Negro", "Cardamomo Verde"],
+      "heart": ["Vetiver de Haití", "Tabaco de Virginia", "Iris Pallida"],
+      "base": ["Cuero Curtido", "Musgo de Roble", "Benjuí de Laos"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "odyssey-mega",
+    "name": "Odyssey Mega",
+    "price": "165.000",
+    "unit": "100ml",
+    "description": "Odyssey Mega captura la esencia de un espíritu aventurero y enérgico. Fragancia vibrante que combina la frescura de los cítricos con la intensidad de las notas amaderadas, ideal para hombres dinámicos que buscan un aroma que destaque por su vitalidad y carisma. Su aroma es principalmente cítrico y aromático.",
+    "badge": null,
+    "image": "images/61edPq_JR1L._UF1000_1000_QL80_54f6dadf-b0d1-48e3-a110-4da53fc19a72.webp",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa Odyssey Mega",
+    "pyramid": {
+      "head": ["Pomelo Rosa", "Jengibre Negro", "Cardamomo Verde"],
+      "heart": ["Vetiver de Haití", "Tabaco de Virginia", "Iris Pallida"],
+      "base": ["Cuero Curtido", "Musgo de Roble", "Benjuí de Laos"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "pride-nebras",
+    "name": "Pride Nebras",
+    "price": "175.000",
+    "unit": "100ml",
+    "description": "De la familia olfativa Ámbar Vainilla para hombres y mujeres, Pride Nebras Eau de Parfum será tu acompañante ideal para esas noches especiales. Como es de costumbre con los aromas de Lattafa, serás el centro de atención en donde estés, con su mezcla entre vainilla y chocolate que encanta al instante.",
+    "badge": "Agotado",
+    "image": "images/perfume-lattafa-pride-nebras-unisex-de100ml.webp",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa Pride Nebras",
+    "pyramid": {
+      "head": ["Pomelo Rosa", "Jengibre Negro", "Cardamomo Verde"],
+      "heart": ["Vetiver de Haití", "Tabaco de Virginia", "Iris Pallida"],
+      "base": ["Cuero Curtido", "Musgo de Roble", "Benjuí de Laos"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "sceptre-bronzite",
+    "name": "Sceptre Bronzite",
+    "price": "150.000",
+    "unit": "100ml",
+    "description": "Maison Alhambra Sceptre Bronzite, cautiva con su combinación de notas cítricas frescas, que aportan una vitalidad energizante, perfectamente equilibradas con la profundidad cálida del ámbar y el toque sensual del almizcle. Elección perfecta para aquellos que buscan un aroma sofisticado y duradero, para cualquier ocasión.",
+    "badge": null,
+    "image": "images/maisonalhambrasceptrebronzite2.webp",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa Sceptre Bronzite",
+    "pyramid": {
+      "head": ["Pomelo Rosa", "Jengibre Negro", "Cardamomo Verde"],
+      "heart": ["Vetiver de Haití", "Tabaco de Virginia", "Iris Pallida"],
+      "base": ["Cuero Curtido", "Musgo de Roble", "Benjuí de Laos"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "tharwah-gold",
+    "name": "Tharwah Gold",
+    "price": "170.000",
+    "unit": "100ml",
+    "description": "Una fragancia con dulzura duradera. Esta fragancia es como ese momento enérgico. Tharwah Gold es una fragancia confitada con sutiles toques de aromas florales heredados del jazmín, la lavanda y el azahar. El comienzo es mayormente dulce seguido de un dulce floral y un secado de cálida dulzura.",
+    "badge": null,
+    "image": "images/Tharwah-Gold-01.webp",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa Tharwah Gold",
+    "pyramid": {
+      "head": ["Pomelo Rosa", "Jengibre Negro", "Cardamomo Verde"],
+      "heart": ["Vetiver de Haití", "Tabaco de Virginia", "Iris Pallida"],
+      "base": ["Cuero Curtido", "Musgo de Roble", "Benjuí de Laos"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "opulent-dubai",
+    "name": "Opulent Dubai",
+    "price": "145.000",
+    "unit": "100ml",
+    "description": "Opulent Dubai se abre con una mezcla tropical y cítrica en la que destacan el mango jugoso y la toronja brillante, realzados por el frescor del limón y un toque especiado de jengibre. Es un perfume sofisticado y exuberante, ideal para quienes buscan una fragancia con carácter oriental moderno y un aire de lujo contemporáneo.",
+    "badge": null,
+    "image": "images/opulent-dubai-lattafa-eau-de-parfum-unissex-1-800x800-4107318079.png",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa Opulent Dubai",
+    "pyramid": {
+      "head": ["Pomelo Rosa", "Jengibre Negro", "Cardamomo Verde"],
+      "heart": ["Vetiver de Haití", "Tabaco de Virginia", "Iris Pallida"],
+      "base": ["Cuero Curtido", "Musgo de Roble", "Benjuí de Laos"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "hawas-fire",
+    "name": "Hawas Fire",
+    "price": "248.000",
+    "unit": "100ml",
+    "description": "Hawas Fire es una fragancia intensa y cautivadora, para hombres y mujeres que buscan un aroma fresco pero con un toque de profundidad y sensualidad. Combina la frescura del mar con la calidez del ámbar. Aroma acuático con carácter y profundidad. Esta composición logra un equilibrio entre energía y elegancia.",
+    "badge": null,
+    "image": "images/512Vuc4NDcL._SL1080_.jpg",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa Hawas Fire",
+    "pyramid": {
+      "head": ["Pomelo Rosa", "Jengibre Negro", "Cardamomo Verde"],
+      "heart": ["Vetiver de Haití", "Tabaco de Virginia", "Iris Pallida"],
+      "base": ["Cuero Curtido", "Musgo de Roble", "Benjuí de Laos"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  },
+  {
+    "id": "odyssey-mandarin-sky",
+    "name": "Odyssey Mandarin Sky",
+    "price": "177.000",
+    "unit": "100ml",
+    "description": "Una fragancia masculina solar donde la energía cítrica se encuentra con la calidez gourmand. Una composición que captura la esencia de un atardecer dorado, con la vivacidad de los cítricos al mediodía y la suavidad seductora del crepúsculo. Adecuado para diversas ocasiones y estaciones del año.",
+    "badge": null,
+    "image": "images/Mandarin-sky.webp",
+    "imageAlt": "Botella Vetiver Cendré con acabado ahumado y detalles en negro",
+    "whatsappMessage": "Hola, me interesa Odyssey Mandarin SkyF",
+    "pyramid": {
+      "head": ["Pomelo Rosa", "Jengibre Negro", "Cardamomo Verde"],
+      "heart": ["Vetiver de Haití", "Tabaco de Virginia", "Iris Pallida"],
+      "base": ["Cuero Curtido", "Musgo de Roble", "Benjuí de Laos"]
+    },
+    "maceration": "7 meses",
+    "units": 40
+  }
+]
